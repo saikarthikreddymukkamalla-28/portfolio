@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sai Karthik - CSE AI/ML Student & Aspiring Software Developer Portfolio. Explore AI/ML projects, robotics, full-stack software development, and technical skills.">
+  <meta name="keywords" content="Sai Karthik, AI ML Engineer, Software Developer, Portfolio, Robotics, Python, C++, Java, ROS, Machine Learning">
+  <meta name="author" content="Sai Karthik">
+  <title>Sai Karthik | CSE AI/ML Student & Aspiring Software Developer</title>
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Elements -->
+  <div class="ambient-background">
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="container navbar-container">
+        <a href="#home" class="nav-logo">
+          <div class="logo-box">SK</div>
+          <span>Sai Karthik</span>
+        </a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" class="btn btn-secondary trigger-resume">
+            <i class="fa-solid fa-file-arrow-down"></i> Resume
+          </a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot"></span> Available for Tech Opportunities
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sai Karthik</span>
+          </h1>
+          <div class="hero-subtitle">
+            <span id="typing-text"></span><span class="typing-cursor"></span>
+          </div>
+          <p class="hero-description">
+            Computer Science & Engineering student specializing in Artificial Intelligence & Machine Learning. Dedicated to crafting intelligent algorithms, scalable software solutions, and cutting-edge robotics applications.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <a href="#" class="btn btn-secondary trigger-resume">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com" target="_blank" class="social-link" title="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:karthiksai.cse@gmail.com" class="social-link" title="Send Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://leetcode.com" target="_blank" class="social-link" title="LeetCode Profile">
+              <i class="fa-solid fa-code"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <img src="assets/avatar.jpg" alt="Sai Karthik Profile Avatar" class="avatar-img">
+          </div>
+          <div class="floating-badge badge-1">
+            <i class="fa-solid fa-brain"></i>
+            <div class="badge-text">
+              <h4>AI & ML</h4>
+              <p>Specialization</p>
+            </div>
+          </div>
+          <div class="floating-badge badge-2">
+            <i class="fa-solid fa-microchip"></i>
+            <div class="badge-text">
+              <h4>Robotics & ROS</h4>
+              <p>Path Planning</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-user-astronaut"></i> Discover Me</span>
+          <h2>About <span class="gradient-text">Sai Karthik</span></h2>
+          <p>Passionate learner, problem solver, and aspiring developer driving innovation through artificial intelligence and software engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-text-card">
+            <h3>Engineering & Innovation</h3>
+            <p>
+              I am currently pursuing my B.Tech degree in <strong>Computer Science and Engineering (Artificial Intelligence & Machine Learning)</strong>. My passion lies at the intersection of data-driven machine learning, modern software architecture, and hardware-software interaction in robotics.
+            </p>
+            <p>
+              Whether it's training neural networks for computer vision tasks, developing clean full-stack web platforms, or configuring ROS navigation stacks for mobile robots, I thrive on tackling complex engineering challenges.
+            </p>
+
+            <h4 style="font-size: 1.1rem; margin-top: 10px; margin-bottom: 12px;">Core Focus Areas</h4>
+            <div class="interests-tags">
+              <span class="tag"><i class="fa-solid fa-robot"></i> Artificial Intelligence & ML</span>
+              <span class="tag"><i class="fa-solid fa-code"></i> Software Engineering</span>
+              <span class="tag"><i class="fa-solid fa-eye"></i> Computer Vision</span>
+              <span class="tag"><i class="fa-solid fa-microchip"></i> Autonomous Robotics</span>
+              <span class="tag"><i class="fa-solid fa-database"></i> Data Structures & Algorithms</span>
+            </div>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="stat-number gradient-text">B.Tech</div>
+              <div class="stat-label">CSE (AI & ML)</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+              <div class="stat-number gradient-text">12+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div class="stat-number gradient-text">8+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+              <div class="stat-number gradient-text">3+</div>
+              <div class="stat-label">Hackathon Wins</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Expertise</span>
+          <h2>Technical <span class="gradient-text">Skills</span></h2>
+          <p>A comprehensive overview of programming languages, machine learning frameworks, software tools, and domain expertise.</p>
+        </div>
+
+        <div class="skills-filter">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="prog">Programming</button>
+          <button class="filter-btn" data-filter="web">Web Tech</button>
+          <button class="filter-btn" data-filter="aiml">AI & ML</button>
+          <button class="filter-btn" data-filter="tools">Tools & Dev</button>
+          <button class="filter-btn" data-filter="robotics">Robotics</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <div class="glass-card skill-card" data-category="prog">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+              <div class="skill-info">
+                <h4>Python</h4>
+                <span>Data Science & AI</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="95%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="prog">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+              <div class="skill-info">
+                <h4>Java</h4>
+                <span>OOP & Backend</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="88%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="prog">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-c"></i></div>
+              <div class="skill-info">
+                <h4>C / C++</h4>
+                <span>Algorithms & Memory</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="85%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Web -->
+          <div class="glass-card skill-card" data-category="web">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+              <div class="skill-info">
+                <h4>HTML5 & CSS3</h4>
+                <span>Responsive Design</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="95%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="web">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+              <div class="skill-info">
+                <h4>JavaScript</h4>
+                <span>ES6+ & Dynamic UI</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="88%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- AI / ML -->
+          <div class="glass-card skill-card" data-category="aiml">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="skill-info">
+                <h4>PyTorch & TensorFlow</h4>
+                <span>Deep Learning</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="88%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="aiml">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-eye"></i></div>
+              <div class="skill-info">
+                <h4>OpenCV & Vision</h4>
+                <span>Image Processing</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="85%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="aiml">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="skill-info">
+                <h4>Scikit-Learn</h4>
+                <span>ML Algorithms</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="92%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="glass-card skill-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+              <div class="skill-info">
+                <h4>Git & GitHub</h4>
+                <span>Version Control</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="92%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
+              <div class="skill-info">
+                <h4>Linux & Bash</h4>
+                <span>OS & Shell Scripting</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="88%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="tools">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-code font-icon"></i></div>
+              <div class="skill-info">
+                <h4>VS Code & IDEs</h4>
+                <span>Development Workflow</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="95%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Robotics -->
+          <div class="glass-card skill-card" data-category="robotics">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
+              <div class="skill-info">
+                <h4>ROS & ROS2</h4>
+                <span>Robot Navigation & SLAM</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="82%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card" data-category="robotics">
+            <div class="skill-header">
+              <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+              <div class="skill-info">
+                <h4>Arduino & Sensors</h4>
+                <span>Embedded Control</span>
+              </div>
+            </div>
+            <div class="skill-progress-bg">
+              <div class="skill-progress-bar" data-width="85%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-cubes"></i> Innovations</span>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p>Explore some of my recent software, machine learning, and robotics projects equipped with interactive live previews and code repositories.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="glass-card project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/project-ai-vision.jpg" alt="AI Drone Vision System" class="project-img">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">PyTorch</span>
+                <span class="project-tag">OpenCV</span>
+                <span class="project-tag">YOLO</span>
+              </div>
+              <h3 class="project-title">Autonomous AI Drone Vision System</h3>
+              <p class="project-description">
+                Real-time object detection and spatial obstacle avoidance platform built for unmanned aerial vehicles (UAVs) using YOLOv8, PyTorch, and OpenCV visual telemetry.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="btn btn-secondary project-btn">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary project-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="glass-card project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/project-health.jpg" alt="Smart Health Diagnostic ML" class="project-img">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">Machine Learning</span>
+                <span class="project-tag">Scikit-Learn</span>
+                <span class="project-tag">Flask</span>
+                <span class="project-tag">HTML/CSS</span>
+              </div>
+              <h3 class="project-title">Smart Health Predictive AI Engine</h3>
+              <p class="project-description">
+                An intelligent healthcare diagnostic web system predicting early cardiovascular and diabetes risk factors with 94.2% accuracy using ensemble ML models.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="btn btn-secondary project-btn">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary project-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="glass-card project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/project-robotics.jpg" alt="ROS Autonomous Mobile Robot" class="project-img">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">ROS2</span>
+                <span class="project-tag">C++</span>
+                <span class="project-tag">LiDAR SLAM</span>
+                <span class="project-tag">Gazebo</span>
+              </div>
+              <h3 class="project-title">ROS Autonomous Robot Navigator</h3>
+              <p class="project-description">
+                Path planning and 2D/3D map generation for differential drive mobile robots utilizing LiDAR point clouds, Nav2 costmaps, and Gazebo physical simulations.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="btn btn-secondary project-btn">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary project-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="glass-card project-card">
+            <div class="project-img-wrapper">
+              <img src="assets/project-web.jpg" alt="DevPulse Analytics Dashboard" class="project-img">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">HTML5/CSS3</span>
+                <span class="project-tag">Glassmorphism</span>
+                <span class="project-tag">REST API</span>
+              </div>
+              <h3 class="project-title">DevPulse Developer Analytics Portal</h3>
+              <p class="project-description">
+                A sleek, modern developer metrics platform visualizing repository activity, code complexity metrics, and project performance insights in real time.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" class="btn btn-secondary project-btn">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-primary project-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Journey</span>
+          <h2>Experience & <span class="gradient-text">Certifications</span></h2>
+          <p>My academic milestones, technical internships, leadership roles, and verified industry credentials.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Artificial Intelligence Intern</h3>
+                  <div class="timeline-org">Tech Vision Labs</div>
+                </div>
+                <span class="timeline-date">June 2025 - August 2025</span>
+              </div>
+              <p class="timeline-desc">
+                Developed and optimized computer vision models for automated image segmentation. Enhanced inference speed by 28% using TensorRT optimization and deployed Flask REST endpoints for model serving.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Robotics Project Team Lead</h3>
+                  <div class="timeline-org">University Innovation & Robotics Club</div>
+                </div>
+                <span class="timeline-date">Jan 2025 - Present</span>
+              </div>
+              <p class="timeline-desc">
+                Leading a team of 6 student developers designing autonomous maze-solving mobile robots. Configured ROS2 navigation node pipelines, sensor integration (IMU + Encoder), and PID velocity controllers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Software Workshop Lead</h3>
+                  <div class="timeline-org">Department of CSE (AI/ML)</div>
+                </div>
+                <span class="timeline-date">Sept 2024 - Dec 2024</span>
+              </div>
+              <p class="timeline-desc">
+                Organized hands-on technical sessions on Python programming, Git/GitHub workflows, and foundational Neural Networks for junior engineering students.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="certifications-section">
+          <h3>Verified Industry Certifications</h3>
+          <div class="certs-grid">
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="cert-info">
+                <h4>Fundamentals of Deep Learning</h4>
+                <p>NVIDIA Deep Learning Institute</p>
+                <span>Issued 2025</span>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+              <div class="cert-info">
+                <h4>AWS Academy Machine Learning</h4>
+                <p>Amazon Web Services</p>
+                <span>Issued 2025</span>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="cert-info">
+                <h4>Machine Learning Specialization</h4>
+                <p>Stanford University / Coursera</p>
+                <span>Issued 2024</span>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+              <div class="cert-info">
+                <h4>ROS Developer Certification</h4>
+                <p>ConstructSim Robotics</p>
+                <span>Issued 2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-award"></i> Honors</span>
+          <h2>Key <span class="gradient-text">Achievements</span></h2>
+          <p>Recognitions, competition victories, and technical milestones earned during my engineering journey.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div class="achievement-details">
+              <h4>Smart India Hackathon Finalist</h4>
+              <span class="badge-org">National Level Technical Hackathon</span>
+              <p>Developed an AI-powered smart agriculture monitoring system using IoT sensors and edge computing models.</p>
+            </div>
+          </div>
+
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon"><i class="fa-solid fa-medal"></i></div>
+            <div class="achievement-details">
+              <h4>1st Rank - University Robotics Challenge</h4>
+              <span class="badge-org">Inter-College Tech Fest</span>
+              <p>Secured 1st place for designing the fastest autonomous obstacle-avoidance bot using ROS path planning algorithms.</p>
+            </div>
+          </div>
+
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon"><i class="fa-solid fa-newspaper"></i></div>
+            <div class="achievement-details">
+              <h4>Best Paper Award - AI Tech Symposium</h4>
+              <span class="badge-org">National Student Conference</span>
+              <p>Presented research paper titled "Optimizing Computer Vision Pipelines for Lightweight Edge Devices".</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2>Let's Build <span class="gradient-text">Something Together</span></h2>
+          <p>Have an exciting project, internship opportunity, or technical question? Feel free to drop me a message!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info-card">
+            <div>
+              <h3>Connect with Sai Karthik</h3>
+              <p>I am always open to discussing new AI projects, software development roles, robotics research, or tech collaborations.</p>
+
+              <div class="contact-methods">
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div class="contact-text">
+                    <h5>Email Direct</h5>
+                    <a href="mailto:karthiksai.cse@gmail.com">karthiksai.cse@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                  <div class="contact-text">
+                    <h5>LinkedIn</h5>
+                    <a href="https://linkedin.com" target="_blank">linkedin.com/in/sai-karthik</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                  <div class="contact-text">
+                    <h5>GitHub</h5>
+                    <a href="https://github.com" target="_blank">github.com/saikarthik-dev</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com" target="_blank" class="social-link"><i class="fa-brands fa-github"></i></a>
+              <a href="https://linkedin.com" target="_blank" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="mailto:karthiksai.cse@gmail.com" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-form-card">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. alex@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Your Message</label>
+                <textarea id="form-message" class="form-textarea" placeholder="Hi Sai, I'd like to collaborate on..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="#home" class="nav-logo">
+        <div class="logo-box">SK</div>
+        <span>Sai Karthik</span>
+      </a>
+
+      <div class="hero-socials">
+        <a href="https://github.com" target="_blank" class="social-link"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:karthiksai.cse@gmail.com" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+
+      <p class="footer-copyright">
+        &copy; 2026 Sai Karthik. Built with Precision, Passion & Glassmorphism Aesthetics.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-notification" id="toast-notification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-message">Notification message here</span>
+  </div>
+
+  <!-- Back To Top Floating Button -->
+  <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
